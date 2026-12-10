@@ -1,0 +1,65 @@
+body {
+    background-color: #55C1FF;
+    color: #102E4A;
+    font-family: "Turret Road", sans-serif;
+}
+
+.darkmode {
+    background-color: #102E4A;
+    color: #55C1FF;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li {
+    margin: 40px 25px;
+    font-size: 20px;
+}
+
+a {
+    color: #715AFF;
+}
+
+h1 {
+    font-family: "Redaction 50", serif;
+    font-size: 45px;
+}
+
+h2 {
+    font-family: "Redaction 50", serif;
+    font-size: 35px;
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    height: 45px;
+    width: 75px;
+    background-color: #715AFF;
+    border-color: #715AFF;
+    border-radius: 5px;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+}
+
+img {
+    border-radius: 10px;
+}
+
+.projects {
+    list-style-type: square;
+    display: block;
+}
